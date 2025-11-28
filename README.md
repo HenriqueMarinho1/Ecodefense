@@ -1,63 +1,59 @@
-# 🌱 EcoDefensor – Jogo 2D Educativo de Ação
+# 🌱 EcoDefense – 2D Educational Action Game
 
-**EcoDefensor** é um jogo 2D de ação desenvolvido em **C usando Allegro**, com foco em **educação ambiental**. O jogador enfrenta criaturas formadas pela poluição enquanto coleta e separa corretamente resíduos recicláveis para salvar o planeta.
-
----
-
-## 🕹 Sobre o Jogo
-- Plataforma 2D com movimentação, combate e coleta de itens
-- Inimigos inspirados em problemas ambientais (smog, petróleo, lixo tóxico)
-- Mecânica educativa de **reciclagem por cores**
-- Mini-quizzes que garantem bônus
-- Fases em cidades, florestas e rios poluídos
+**EcoDefense** is a 2D action game developed in **C using the Allegro 5 library**, focused on **environmental education**. The player battles pollution-based creatures while collecting and correctly sorting recyclable materials to save the planet.
 
 ---
 
-## 🎯 Objetivo
-Derrotar criaturas poluidoras, limpar ambientes e restaurar o equilíbrio natural mostrando que pequenas ações sustentáveis fazem diferença.
+## 🕹 About the Game
+- 2D platform-style gameplay with movement, combat, and item collection
+- Enemies inspired by real pollution problems (smog, oil, toxic waste, etc.)
+- Educational recycling system based on item categories
+- Mini-quizzes that reward bonus points
+- Levels set in polluted cities, forests, beaches and rivers
 
 ---
 
-## 📚 O que o jogador aprende
-| Conteúdo | Aprendizado |
-|----------|-------------|
-| Separar lixo corretamente | Reciclagem e sustentabilidade |
-| Impacto da poluição | Responsabilidade ambiental |
-| Ações ecológicas | Benefícios reais para o planeta |
+## 🎯 Objective
+Clean polluted environments, defeat contamination creatures, and restore the natural balance—showing that small sustainable actions can create big results.
 
 ---
 
-## 🛠 Tecnologias Utilizadas
-- **Linguagem:** C
-- **Framework / Biblioteca:** Allegro 5
-- **Ferramenta de compilação:** GCC / MinGW / Code::Blocks / Dev-C++ *(personalize)*
-- **Plataforma:** Windows / Linux
+## 📚 Educational Purpose
+| Topic | Learning Benefit |
+|--------|--------------------|
+| Correct waste separation | Recycling and sustainability |
+| Pollution awareness | Environmental responsibility |
+| Eco-friendly actions | Real-world impact on the planet |
 
 ---
 
-## 🚧 Status do Projeto
-**Em Desenvolvimento** ⏳
-
-Funcionalidades atuais:
-- Protótipo de movimentação do personagem
-- Renderização de sprites e cenário
-- Sistema básico de coleta de itens
-
-Próximas features:
-- Sistema de pontuação por reciclagem
-- Inimigos e IA simples
-- Interface HUD e barras de energia
-- Mini-quiz para bônus
+## 🛠 Technologies Used
+- **Language:** C
+- **Library/Framework:** Allegro 5
+- **Compiler/IDE:** GCC / MinGW / Code::Blocks / Dev-C++ 
+- **Platforms:** Windows / Linux
 
 ---
 
-## 📦 Como Executar
+## 🚧 Project Status
+**In Development** ⏳
 
-### Pré-requisitos
-- Allegro 5 instalado
-- Compilador compatível com C
+Current features:
+- Character movement prototype
+- Sprite rendering and map display
+- Basic item collection system
 
-### Compilação (Exemplo GCC)
-```bash
-gcc main.c -o EcoDefensor -lallegro -lallegro_image -lallegro_primitives -lallegro_font -lallegro_ttf -lallegro_audio -lallegro_acodec
-./EcoDefensor
+Upcoming features:
+- Recycling score system
+- Enemy AI and combat system
+- HUD and energy bars
+- Mini-quiz bonus system
+
+---
+
+## 📦 How to Run
+
+### Requirements
+- Allegro 5 installed
+- C compiler
+
